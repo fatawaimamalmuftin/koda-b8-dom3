@@ -4,69 +4,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tentang form</title>
+    <title>hasuk survey</title>
 </head>
 
 <body>
-    <div>
-        <form action="/koda-b8-html4/hasilHimpunSurvei.html" method="get" target="_blank">
-            <label for="namaUser">Siapa nama anda?</label>
-            <div>
-                <input type="text" name="namaUser" id="nama">
-            </div>
+    <!DOCTYPE html>
+    <html lang="en">
 
-            <label for="umurUser">Berapa umur anda?</label>
-            <div>
-                <input type="text" name="umurUser">
-            </div>
+    <head>
+        <meta charset="UTF-8">
+        <title>Survey DOM</title>
+    </head>
 
-            <label for="JK">Apa jenis kelamin anda?</label>
+    <body>
 
-            <div>
-                <input type="radio" name="JK" value="laki-laki">
-                <label for="JK">laki-laki</label>
+        <script>
+            const form = document.createElement("form");
+            form.action = "SurveiPerokok.html";
+            form.method = "get";
 
-                <input type="radio" name="JK" value="Perempuan">
-                <label for="JK">Perempuan</label>
-            </div>
+            const labelNama = document.createElement("label");
+            labelNama.textContent = "Siapa nama anda?";
 
-            <label for="Rokok">Apakah anda perokok?</label>
+            const inputNama = document.createElement("input");
+            inputNama.type = "text";
+            inputNama.name = "namaUser";
 
-            <div>
-                <input type="radio" name="PR" value="Ya">
-                <label for="PR">Ya</label>
-                <input type="radio" name="PR" value="Tidak">
-                <label for="PR">Tidak</label>
-            </div>
+            const labelUmur = document.createElement("label");
+            labelUmur.textContent = "Berapa umur anda?";
 
-            <label for="RokokApa">Rokok apa aja yg pernah kamu coba?</label>
+            const inputUmur = document.createElement("input");
+            inputUmur.type = "number";
+            inputUmur.name = "umurUser";
 
-            <div>
-                <input type="checkbox" name="RokokApa" id="ggF">
-                <label for="RokokApa">Gudang Garasm Filter</label>
-            </div>
+            const labelJK = document.createElement("label");
+            labelJK.textContent = "Apa jenis kelamin anda?";
 
-            <div>
-                <input type="checkbox" name="RokokApa" id="LS">
-                <label for="RokokApa">Lucky Strike</label>
-            </div>
+            const radioLaki = document.createElement("input");
+            radioLaki.type = "radio";
+            radioLaki.name = "JK";
+            radioLaki.value = "Laki-laki";
 
-            <div>
-                <input type="checkbox" name="RokokApa" id="MLB">
-                <label for="RokokApa">Malboro</label>
-            </div>
+            const teksLaki = document.createElement("label");
+            teksLaki.textContent = "Laki-laki";
 
-            <div>
-                <input type="checkbox" name="RokokApa" id="ESE">
-                <label for="RokokApa">Esse</label>
-            </div>
+            const radioPerempuan = document.createElement("input");
+            radioPerempuan.type = "radio";
+            radioPerempuan.name = "JK";
+            radioPerempuan.value = "Perempuan";
 
-            <div>
-                <button type="reset">Hapus semua</button>
-                <button type="submit">Submit</button>
-            </div>
-        </form>
-    </div>
+            const teksPerempuan = document.createElement("label");
+            teksPerempuan.textContent = "Perempuan";
+
+            const labelRokok = document.createElement("label");
+            labelRokok.textContent = "Apakah anda perokok?";
+
+            const radioYa = document.createElement("input");
+            radioYa.type = "radio";
+            radioYa.name = "PR";
+            radioYa.value = "Ya";
+
+            const teksYa = document.createElement("label");
+            teksYa.textContent = "Ya";
+
+            const radioTidak = document.createElement("input");
+            radioTidak.type = "radio";
+            radioTidak.name = "PR";
+            radioTidak.value = "Tidak";
+
+            const teksTidak = document.createElement("label");
+            teksTidak.textContent = "Tidak";
+
+            const labelMerek = document.createElement("label");
+            labelMerek.textContent = "Rokok apa saja yang pernah dicoba?";
+
+            const cbGG = document.createElement("input");
+            cbGG.type = "checkbox";
+            cbGG.name = "RokokApa";
+            cbGG.value = "Gudang Garam Filter";
+
+            const teksGG = document.createElement("label");
+            teksGG.textContent = "Gudang Garam Filter";
+
+            const btnReset = document.createElement("button");
+            btnReset.type = "reset";
+            btnReset.textContent = "Hapus Semua";
+
+            const btnSubmit = document.createElement("button");
+            btnSubmit.type = "submit";
+            btnSubmit.textContent = "Submit";
+
+            form.appendChild(labelNama);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(inputNama);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(document.createElement("br"));
+
+            form.appendChild(labelUmur);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(inputUmur);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(document.createElement("br"));
+
+            form.appendChild(labelJK);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(radioLaki);
+            form.appendChild(teksLaki);
+            form.appendChild(radioPerempuan);
+            form.appendChild(teksPerempuan);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(document.createElement("br"));
+
+            form.appendChild(labelRokok);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(radioYa);
+            form.appendChild(teksYa);
+            form.appendChild(radioTidak);
+            form.appendChild(teksTidak);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(document.createElement("br"));
+
+            form.appendChild(labelMerek);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(cbGG);
+            form.appendChild(teksGG);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(document.createElement("br"));
+
+            form.appendChild(btnReset);
+            form.appendChild(btnSubmit);
+
+            document.body.appendChild(form);
+
+        </script>
+
+    </body>
+
+    </html>
 </body>
 
 </html>
