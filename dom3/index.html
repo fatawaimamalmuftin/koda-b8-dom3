@@ -19,8 +19,6 @@
     <body>
         <script>
             const form = document.createElement("form");
-            form.action = "SurveiPerokok.html";
-            form.method = "get";
 
             const labelNama = document.createElement("label");
             labelNama.textContent = "Siapa nama anda?";
@@ -81,9 +79,29 @@
             cbGG.type = "checkbox";
             cbGG.name = "RokokApa";
             cbGG.value = "Gudang Garam Filter";
-
             const teksGG = document.createElement("label");
             teksGG.textContent = "Gudang Garam Filter";
+
+            const cbMLB = document.createElement("input");
+            cbMLB.type = "checkbox";
+            cbMLB.name = "RokokApa";
+            cbMLB.value = "Malboro";
+            const teksMLB = document.createElement("label");
+            teksMLB.textContent = "Malboro";
+
+            const cbLCS = document.createElement("input");
+            cbLCS.type = "checkbox";
+            cbLCS.name = "RokokApa";
+            cbLCS.value = "Lucky Srike";
+            const teksLCS = document.createElement("label");
+            teksLCS.textContent = "Lucky Srike";
+
+            const cbEsse = document.createElement("input");
+            cbEsse.type = "checkbox";
+            cbEsse.name = "RokokApa";
+            cbEsse.value = "Esse mild";
+            const teksEsse = document.createElement("label");
+            teksEsse.textContent = "Esse mild";
 
             const btnReset = document.createElement("button");
             btnReset.type = "reset";
@@ -127,6 +145,15 @@
             form.appendChild(document.createElement("br"));
             form.appendChild(cbGG);
             form.appendChild(teksGG);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(cbMLB);
+            form.appendChild(teksMLB);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(cbLCS);
+            form.appendChild(teksLCS);
+            form.appendChild(document.createElement("br"));
+            form.appendChild(cbEsse);
+            form.appendChild(teksEsse);
             form.appendChild(document.createElement("br"));
             form.appendChild(document.createElement("br"));
 
